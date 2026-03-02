@@ -4,8 +4,8 @@ import { faqItems } from '@/lib/data';
 import styles from './page.module.css';
 
 export const metadata = {
-  title: 'FAQ - Brazos Oaks Storage',
-  description: 'Find answers to frequently asked questions about Brazos Oaks Storage. Learn about access hours, payments, security, and more.',
+  title: 'FAQ - [Site Name]',
+  description: '[FAQ page description.]',
 };
 
 export default function FAQ() {
@@ -18,11 +18,11 @@ export default function FAQ() {
               <circle cx="12" cy="12" r="10" />
               <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3M12 17h.01" />
             </svg>
-            Got Questions?
+            [Badge text]
           </div>
-          <h1 className={styles.title}>Frequently Asked Questions</h1>
+          <h1 className={styles.title}>[Page title]</h1>
           <p className={styles.subtitle}>
-            Everything you need to know about renting a storage unit with us. Can't find your answer? Give us a call!
+            [Page subtitle.]
           </p>
         </div>
       </section>
@@ -35,13 +35,13 @@ export default function FAQ() {
 
       <section className={styles.cta}>
         <div className={styles.ctaContainer}>
-          <h2 className={styles.ctaTitle}>Still Have Questions?</h2>
+          <h2 className={styles.ctaTitle}>[CTA title]</h2>
           <p className={styles.ctaText}>
-            Our team is happy to help. Reach out by phone or visit our contact page.
+            [CTA description.]
           </p>
           <div className={styles.ctaButtons}>
-            <CTAButton href="tel:+12547445127" variant="phone">
-              Call (254) 744-5127
+            <CTAButton href="#" variant="phone">
+              [Phone CTA]
             </CTAButton>
             <CTAButton href="/contact/" variant="secondary">
               Contact Us

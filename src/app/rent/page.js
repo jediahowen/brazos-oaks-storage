@@ -3,8 +3,8 @@ import CTAButton from '@/components/CTAButton';
 import styles from './page.module.css';
 
 export const metadata = {
-  title: 'Reserve a Unit - Brazos Oaks Storage',
-  description: 'Reserve your storage unit online at Brazos Oaks Storage. Check availability, view pricing, and secure your unit in minutes.',
+  title: '[Reserve / Rent] - [Site Name]',
+  description: '[Rent page description.]',
 };
 
 export default function Rent() {
@@ -19,11 +19,11 @@ export default function Rent() {
               <line x1="8" y1="2" x2="8" y2="6" />
               <line x1="3" y1="10" x2="21" y2="10" />
             </svg>
-            Reserve Online
+            [Badge text]
           </div>
-          <h1 className={styles.title}>Reserve Your Storage Unit</h1>
+          <h1 className={styles.title}>[Page title]</h1>
           <p className={styles.subtitle}>
-            Check availability, view real-time pricing, and reserve your unit online. It only takes a few minutes!
+            [Page subtitle.]
           </p>
         </div>
       </section>
@@ -44,10 +44,8 @@ export default function Rent() {
                   <polyline points="12 6 12 12 16 14" />
                 </svg>
               </div>
-              <h3 className={styles.infoTitle}>Quick & Easy</h3>
-              <p className={styles.infoText}>
-                Reserve your unit in minutes. No credit card required to check availability.
-              </p>
+              <h3 className={styles.infoTitle}>[Card title 1]</h3>
+              <p className={styles.infoText}>[Card description 1.]</p>
             </div>
             <div className={styles.infoCard}>
               <div className={styles.infoIcon}>
@@ -58,10 +56,8 @@ export default function Rent() {
                   <line x1="3" y1="10" x2="21" y2="10" />
                 </svg>
               </div>
-              <h3 className={styles.infoTitle}>Flexible Terms</h3>
-              <p className={styles.infoText}>
-                Month-to-month rentals with no long-term commitments. Cancel anytime with 10 days notice.
-              </p>
+              <h3 className={styles.infoTitle}>[Card title 2]</h3>
+              <p className={styles.infoText}>[Card description 2.]</p>
             </div>
             <div className={styles.infoCard}>
               <div className={styles.infoIcon}>
@@ -69,10 +65,8 @@ export default function Rent() {
                   <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
                 </svg>
               </div>
-              <h3 className={styles.infoTitle}>Secure & Safe</h3>
-              <p className={styles.infoText}>
-                Your belongings are protected with 24/7 video surveillance and electronic gate access.
-              </p>
+              <h3 className={styles.infoTitle}>[Card title 3]</h3>
+              <p className={styles.infoText}>[Card description 3.]</p>
             </div>
           </div>
         </div>
@@ -80,13 +74,13 @@ export default function Rent() {
 
       <section className={styles.cta}>
         <div className={styles.ctaContainer}>
-          <h2 className={styles.ctaTitle}>Prefer to Talk to Someone?</h2>
+          <h2 className={styles.ctaTitle}>[CTA title]</h2>
           <p className={styles.ctaText}>
-            Our friendly staff is here to help you find the perfect storage solution. Give us a call!
+            [CTA description.]
           </p>
           <div className={styles.ctaButtons}>
-            <CTAButton href="tel:+12547445127" variant="phone" size="lg">
-              Call (254) 744-5127
+            <CTAButton href="#" variant="phone" size="lg">
+              [Phone CTA]
             </CTAButton>
             <CTAButton href="/contact/" variant="secondary" size="lg">
               Contact Us

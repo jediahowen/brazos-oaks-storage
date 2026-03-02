@@ -2,8 +2,8 @@ import CTAButton from '@/components/CTAButton';
 import styles from './page.module.css';
 
 export const metadata = {
-  title: 'About Us - Brazos Oaks Storage',
-  description: 'Learn about Brazos Oaks Storage, your trusted self-storage facility in Waco and Elm Mott, Texas. Locally owned and operated for over 15 years.',
+  title: 'About Us - [Site Name]',
+  description: '[About page description.]',
 };
 
 export default function About() {
@@ -17,11 +17,11 @@ export default function About() {
               <circle cx="9" cy="7" r="4" />
               <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" />
             </svg>
-            Our Story
+            [Badge text]
           </div>
-          <h1 className={styles.title}>About Brazos Oaks Storage</h1>
+          <h1 className={styles.title}>[Page title]</h1>
           <p className={styles.subtitle}>
-            Your trusted partner for secure, affordable self-storage in Central Texas.
+            [Page subtitle.]
           </p>
         </div>
       </section>
@@ -30,12 +30,12 @@ export default function About() {
         <div className={styles.container}>
           <div className={styles.grid}>
             <div>
-              <h2 className={styles.sectionTitle}>Serving Waco Since 2009</h2>
+              <h2 className={styles.sectionTitle}>[Section title]</h2>
               <p className={styles.text}>
-                For over 15 years, Brazos Oaks Storage has been providing secure, affordable storage solutions to families and businesses throughout Central Texas. Located in Elm Mott, just minutes from downtown Waco, we've built our reputation on reliability, security, and exceptional customer service.
+                [Paragraph 1.]
               </p>
               <p className={styles.text}>
-                As a locally owned and operated facility, we understand the unique needs of our community. Whether you're storing household items during a move, keeping business inventory safe, or storing recreational vehicles, we're here to help.
+                [Paragraph 2.]
               </p>
             </div>
             <div className={styles.image}>
@@ -44,8 +44,8 @@ export default function About() {
                   <rect x="3" y="3" width="18" height="18" rx="2" />
                   <path d="M3 9h18M9 3v18" />
                 </svg>
-                <p>Brazos Oaks Storage</p>
-                <p className={styles.imageSubtext}>Elm Mott, Texas</p>
+                <p>[Image caption]</p>
+                <p className={styles.imageSubtext}>[Location]</p>
               </div>
             </div>
           </div>
@@ -54,7 +54,7 @@ export default function About() {
 
       <section className={styles.features}>
         <div className={styles.container}>
-          <h2 className={styles.sectionTitle}>Why Choose Us?</h2>
+          <h2 className={styles.sectionTitle}>[Section title]</h2>
           <div className={styles.featuresGrid}>
             <div className={styles.feature}>
               <div className={styles.featureIcon}>
@@ -62,10 +62,8 @@ export default function About() {
                   <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
                 </svg>
               </div>
-              <h3 className={styles.featureTitle}>Secure Facility</h3>
-              <p className={styles.featureText}>
-                Perimeter fencing, electronic gate access, and 24-hour video surveillance keep your belongings safe.
-              </p>
+              <h3 className={styles.featureTitle}>[Title]</h3>
+              <p className={styles.featureText}>[Description.]</p>
             </div>
             <div className={styles.feature}>
               <div className={styles.featureIcon}>
@@ -74,10 +72,8 @@ export default function About() {
                   <polyline points="12 6 12 12 16 14" />
                 </svg>
               </div>
-              <h3 className={styles.featureTitle}>24/7 Access</h3>
-              <p className={styles.featureText}>
-                Access your unit anytime with your personal gate code. No need to wait for office hours.
-              </p>
+              <h3 className={styles.featureTitle}>[Title]</h3>
+              <p className={styles.featureText}>[Description.]</p>
             </div>
             <div className={styles.feature}>
               <div className={styles.featureIcon}>
@@ -88,10 +84,8 @@ export default function About() {
                   <line x1="3" y1="10" x2="21" y2="10" />
                 </svg>
               </div>
-              <h3 className={styles.featureTitle}>Flexible Terms</h3>
-              <p className={styles.featureText}>
-                Month-to-month rentals with no long-term commitments. Rent for as long as you need.
-              </p>
+              <h3 className={styles.featureTitle}>[Title]</h3>
+              <p className={styles.featureText}>[Description.]</p>
             </div>
             <div className={styles.feature}>
               <div className={styles.featureIcon}>
@@ -100,10 +94,8 @@ export default function About() {
                   <circle cx="12" cy="10" r="3" />
                 </svg>
               </div>
-              <h3 className={styles.featureTitle}>Convenient Location</h3>
-              <p className={styles.featureText}>
-                Easy access from I-35, just minutes from downtown Waco. Wide driveways for easy loading and unloading.
-              </p>
+              <h3 className={styles.featureTitle}>[Title]</h3>
+              <p className={styles.featureText}>[Description.]</p>
             </div>
           </div>
         </div>
@@ -111,14 +103,14 @@ export default function About() {
 
       <section className={styles.cta}>
         <div className={styles.ctaContainer}>
-          <h2 className={styles.ctaTitle}>Ready to Store With Us?</h2>
+          <h2 className={styles.ctaTitle}>[CTA title]</h2>
           <p className={styles.ctaText}>
-            Reserve your unit online or give us a call. We're here to help you find the perfect storage solution.
+            [CTA description.]
           </p>
           <div className={styles.ctaButtons}>
-            <CTAButton href="https://www.brazosoaksstorage.com/sites">Reserve a Unit</CTAButton>
-            <CTAButton href="tel:+12547445127" variant="phone">
-              Call (254) 744-5127
+            <CTAButton href="#">[Reserve CTA]</CTAButton>
+            <CTAButton href="#" variant="phone">
+              [Phone CTA]
             </CTAButton>
           </div>
         </div>

@@ -17,9 +17,9 @@ export default function BookingEmbed() {
     <div className={styles.container}>
       {!isLoaded ? (
         <div className={styles.placeholder}>
-          <h3 className={styles.placeholderTitle}>Reserve Your Storage Unit</h3>
+          <h3 className={styles.placeholderTitle}>[Booking section title]</h3>
           <p className={styles.placeholderText}>
-            Check availability, view pricing, and reserve your unit online. Click below to get started!
+            [Booking section description.]
           </p>
           <div className={styles.buttons}>
             <a
@@ -29,10 +29,10 @@ export default function BookingEmbed() {
               className={styles.externalButton}
               onClick={() => trackRentEmbedLoaded()}
             >
-              Reserve Online Now
+              [Reserve online CTA]
             </a>
             <button onClick={handleLoad} className={styles.loadButton}>
-              Load Reservation Tool
+              [Load reservation tool]
             </button>
           </div>
         </div>

@@ -4,8 +4,8 @@ import { features } from '@/lib/data';
 import styles from './page.module.css';
 
 export const metadata = {
-  title: 'Brazos Oaks Storage - Secure Self Storage in Waco, Texas',
-  description: 'Secure, affordable self-storage in Waco and Elm Mott, Texas. 24/7 access, security cameras, and month-to-month rentals. Reserve your unit online today!',
+  title: '[Site Name] - [Tagline]',
+  description: '[Home page description.]',
 };
 
 export default function Home() {
@@ -18,20 +18,20 @@ export default function Home() {
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
               <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
             </svg>
-            Trusted by Waco Families & Businesses
+            [Badge text]
           </div>
           <h1 className={styles.heroTitle}>
-            Secure Storage in <span className={styles.heroHighlight}>Waco</span> You Can Trust
+            [Your headline] <span className={styles.heroHighlight}>[Highlight]</span> [Rest of headline]
           </h1>
           <p className={styles.heroSubtitle}>
-            Conveniently located in Elm Mott, Texas. Drive-up access, 24/7 gate entry, and flexible month-to-month rentals for all your storage needs.
+            [Subheadline or short description.]
           </p>
           <div className={styles.heroButtons}>
-            <CTAButton href="https://www.brazosoaksstorage.com/sites" size="lg">
-              Reserve a Unit
+            <CTAButton href="#" size="lg">
+              [Primary CTA]
             </CTAButton>
-            <CTAButton href="tel:+12547445127" variant="phone" size="lg">
-              Call (254) 744-5127
+            <CTAButton href="#" variant="phone" size="lg">
+              [Phone CTA]
             </CTAButton>
           </div>
         </div>
@@ -40,16 +40,16 @@ export default function Home() {
       <section className={styles.stats}>
         <div className={styles.statsContainer}>
           <div className={styles.stat}>
-            <span className={styles.statNumber}>100+</span>
-            <span className={styles.statLabel}>Storage Units</span>
+            <span className={styles.statNumber}>[Stat 1]</span>
+            <span className={styles.statLabel}>[Label 1]</span>
           </div>
           <div className={styles.stat}>
-            <span className={styles.statNumber}>24/7</span>
-            <span className={styles.statLabel}>Gate Access</span>
+            <span className={styles.statNumber}>[Stat 2]</span>
+            <span className={styles.statLabel}>[Label 2]</span>
           </div>
           <div className={styles.stat}>
-            <span className={styles.statNumber}>15+</span>
-            <span className={styles.statLabel}>Years Serving Waco</span>
+            <span className={styles.statNumber}>[Stat 3]</span>
+            <span className={styles.statLabel}>[Label 3]</span>
           </div>
         </div>
       </section>
@@ -57,9 +57,9 @@ export default function Home() {
       <section className={styles.features}>
         <div className={styles.container}>
           <div className={styles.sectionHeader}>
-            <h2 className={styles.sectionTitle}>Why Choose Brazos Oaks Storage?</h2>
+            <h2 className={styles.sectionTitle}>[Section title]</h2>
             <p className={styles.sectionSubtitle}>
-              We're committed to providing a safe, clean, and convenient storage experience for our community.
+              [Section subtitle.]
             </p>
           </div>
           <div className={styles.featuresGrid}>
@@ -72,13 +72,13 @@ export default function Home() {
 
       <section className={styles.cta}>
         <div className={styles.ctaContainer}>
-          <h2 className={styles.ctaTitle}>Ready to Get Started?</h2>
+          <h2 className={styles.ctaTitle}>[CTA headline]</h2>
           <p className={styles.ctaText}>
-            Reserve your unit online in minutes or give us a call. We're here to help you find the perfect storage solution.
+            [CTA description.]
           </p>
           <div className={styles.ctaButtons}>
-            <CTAButton href="https://www.brazosoaksstorage.com/sites" variant="secondary" size="lg" className={styles.ctaButtonWhite}>
-              Reserve Online Now
+            <CTAButton href="#" variant="secondary" size="lg" className={styles.ctaButtonWhite}>
+              [CTA button]
             </CTAButton>
             <CTAButton href="/unit-sizes/" variant="outline" size="lg" className={styles.ctaButtonOutline}>
               View Unit Sizes
@@ -91,9 +91,9 @@ export default function Home() {
         <div className={styles.container}>
           <div className={styles.trustGrid}>
             <div>
-              <h2 className={styles.sectionTitle}>A Name You Can Trust</h2>
+              <h2 className={styles.sectionTitle}>[Trust section title]</h2>
               <p className={styles.trustText}>
-                For over 15 years, Brazos Oaks Storage has been the trusted choice for families and businesses in Central Texas. Our commitment to security, cleanliness, and customer service sets us apart.
+                [Trust section paragraph.]
               </p>
               <div className={styles.trustFeatures}>
                 <div className={styles.trustFeature}>
@@ -103,8 +103,8 @@ export default function Home() {
                     </svg>
                   </div>
                   <div>
-                    <h4 className={styles.trustFeatureTitle}>Locally Owned & Operated</h4>
-                    <p className={styles.trustFeatureText}>We live here too. Your belongings matter to us.</p>
+                    <h4 className={styles.trustFeatureTitle}>[Feature title 1]</h4>
+                    <p className={styles.trustFeatureText}>[Feature description 1.]</p>
                   </div>
                 </div>
                 <div className={styles.trustFeature}>
@@ -116,8 +116,8 @@ export default function Home() {
                     </svg>
                   </div>
                   <div>
-                    <h4 className={styles.trustFeatureTitle}>Friendly, Helpful Staff</h4>
-                    <p className={styles.trustFeatureText}>Real people ready to help, not automated phone trees.</p>
+                    <h4 className={styles.trustFeatureTitle}>[Feature title 2]</h4>
+                    <p className={styles.trustFeatureText}>[Feature description 2.]</p>
                   </div>
                 </div>
               </div>
@@ -129,8 +129,8 @@ export default function Home() {
                     <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
                   </svg>
                 </div>
-                <p>Secure Storage Facility</p>
-                <p className={styles.trustImageSubtext}>Elm Mott, Texas</p>
+                <p>[Image caption]</p>
+                <p className={styles.trustImageSubtext}>[Location]</p>
               </div>
             </div>
           </div>

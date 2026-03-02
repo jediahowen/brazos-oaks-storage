@@ -4,8 +4,8 @@ import { unitSizes } from '@/lib/data';
 import styles from './page.module.css';
 
 export const metadata = {
-  title: 'Unit Sizes & Pricing - Brazos Oaks Storage',
-  description: 'Find the perfect storage unit size for your needs. From 5x5 closet-sized units to 10x20 garage-sized spaces. View what fits and reserve online.',
+  title: '[Unit Sizes] - [Site Name]',
+  description: '[Unit sizes page description.]',
 };
 
 export default function UnitSizes() {
@@ -19,11 +19,11 @@ export default function UnitSizes() {
               <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
               <line x1="12" y1="22.08" x2="12" y2="12" />
             </svg>
-            Find Your Perfect Fit
+            [Badge text]
           </div>
-          <h1 className={styles.title}>Unit Sizes & Pricing</h1>
+          <h1 className={styles.title}>[Page title]</h1>
           <p className={styles.subtitle}>
-            We offer a variety of unit sizes to fit your needs, from small personal storage to large vehicle and commercial spaces.
+            [Page subtitle.]
           </p>
         </div>
       </section>
@@ -38,10 +38,10 @@ export default function UnitSizes() {
 
           <div className={styles.help}>
             <p className={styles.helpText}>
-              Not sure which size you need? Give us a call and we'll help you find the right fit.
+              [Help text.]
             </p>
-            <CTAButton href="tel:+12547445127" variant="phone">
-              Call (254) 744-5127
+            <CTAButton href="#" variant="phone">
+              [Phone CTA]
             </CTAButton>
           </div>
         </div>
@@ -49,12 +49,12 @@ export default function UnitSizes() {
 
       <section className={styles.cta}>
         <div className={styles.ctaContainer}>
-          <h2 className={styles.ctaTitle}>Need Help Choosing?</h2>
+          <h2 className={styles.ctaTitle}>[CTA title]</h2>
           <p className={styles.ctaText}>
-            Our team is available to help you select the perfect unit size. We can even show you available units in person before you commit.
+            [CTA description.]
           </p>
           <div className={styles.ctaButtons}>
-            <CTAButton href="https://www.brazosoaksstorage.com/sites">Reserve a Unit Now</CTAButton>
+            <CTAButton href="#">[Reserve CTA]</CTAButton>
             <CTAButton href="/contact/" variant="secondary">
               Contact Us
             </CTAButton>

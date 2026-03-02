@@ -7,8 +7,8 @@ import './globals.css';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata = {
-  title: 'Brazos Oaks Storage - Secure Self Storage in Waco, Texas',
-  description: 'Secure, affordable self-storage in Waco and Elm Mott, Texas. 24/7 access, security cameras, and month-to-month rentals. Reserve your unit online today!',
+  title: '[Site Name] - [Tagline]',
+  description: '[Site description for search results.]',
 };
 
 export default function RootLayout({ children }) {

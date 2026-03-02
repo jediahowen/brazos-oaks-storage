@@ -30,8 +30,8 @@ export default function Nav() {
               </svg>
             </div>
             <div className={styles.logoText}>
-              <span className={styles.logoTitle}>Brazos Oaks</span>
-              <span className={styles.logoSubtitle}>Storage</span>
+              <span className={styles.logoTitle}>[Site Name]</span>
+              <span className={styles.logoSubtitle}>[Tagline]</span>
             </div>
           </Link>
 
@@ -48,7 +48,7 @@ export default function Nav() {
           </div>
 
           <div className={styles.desktopCTA}>
-            <CTAButton href="https://www.brazosoaksstorage.com/sites">Reserve a Unit</CTAButton>
+            <CTAButton href="#">[Reserve CTA]</CTAButton>
           </div>
 
           <button
@@ -85,8 +85,8 @@ export default function Nav() {
             </Link>
           ))}
           <div className={styles.mobileCTA}>
-            <CTAButton href="https://www.brazosoaksstorage.com/sites" onClick={() => setIsOpen(false)}>
-              Reserve a Unit
+            <CTAButton href="#" onClick={() => setIsOpen(false)}>
+              [Reserve CTA]
             </CTAButton>
           </div>
         </div>
