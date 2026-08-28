@@ -1,0 +1,10 @@
+{
+  "name": "Brazos Oaks Storage",
+  "install": "cd /agent/repos/brazos-oaks-storage\nnpm ci",
+  "terminals": [
+    {
+      "name": "next-dev",
+      "command": "cd /agent/repos/brazos-oaks-storage && npm run dev"
+    }
+  ]
+}
