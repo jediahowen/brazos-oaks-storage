@@ -4,7 +4,7 @@ One-page climate-controlled storage landing for **Brazos Oaks Storage**. Same jo
 
 The real facility website and rental tool stay on [brazosoaksstorage.com](https://www.brazosoaksstorage.com). This site does not replace Storeganise.
 
-**Do not point DNS until Jed approves.** This repo does not change DNS, Bluehost, or the registrar.
+Jed approved pointing this domain. Nameservers are already Bluehost (`ns1.bluehost.com` / `ns2.bluehost.com`). Going live still requires uploading `out/` in cPanel (this agent has no FTP/cPanel password).
 
 ## What it is
 
@@ -51,9 +51,17 @@ Keep or merge `.htaccess` from `out/` so `/climate/` and old stub paths 301 to `
 - [ ] 10×10 shows Waitlist / Notify me
 - [ ] Hero and “Where it is” use the real facility photos
 
-## DNS
+## DNS (already on Bluehost)
 
-Point `wacoclimatestorage.com` at this Bluehost account **only after Jed reviews the page**. Until then, preview with `npm run dev` or a Bluehost temp URL.
+As of 2026-08-30:
+
+- Nameservers: `ns1.bluehost.com`, `ns2.bluehost.com`
+- A record: `66.81.203.198` (`wacoclimatestorage.com` and `www`)
+- Live fetch: **502** until files are in that account’s document root
+
+That is the same registrar/host pattern as `elmmottstorage.com` (also Bluehost NS; different server IP `162.241.224.104`).
+
+**Remaining (cPanel, not DNS):** add/assign `wacoclimatestorage.com` as an addon domain, then upload the contents of `out/` into its `public_html`. Enable SSL (Let’s Encrypt) after the files are there.
 
 ## Booking URLs
 

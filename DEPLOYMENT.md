@@ -24,4 +24,4 @@ npm run build
 - `/climate/` 301s to `/` if `.htaccess` is active
 - Book → `https://www.brazosoaksstorage.com/sites/brazos-oaks-storage`
 
-Do not point DNS until Jed approves.
+DNS is already on Bluehost. After upload, issue SSL in cPanel if HTTPS 502s. This agent cannot log into cPanel without an FTP/password.
