@@ -1,218 +1,74 @@
-# Brazos Oaks Storage - Marketing Website
+# wacoclimatestorage.com
 
-A fast, lightweight marketing website for Brazos Oaks Storage built with Next.js (App Router) and static export for Bluehost hosting.
+One-page climate-controlled storage landing for **Brazos Oaks Storage**. Same job as [elmmottstorage.com](https://elmmottstorage.com): a compact homepage that sends people to live Storeganise booking.
 
-## Features
+The real facility website and rental tool stay on [brazosoaksstorage.com](https://www.brazosoaksstorage.com). This site does not replace Storeganise.
 
-- ✅ Next.js 14 with App Router
-- ✅ Static export (no server runtime required)
-- ✅ Mobile-first, responsive design
-- ✅ Google Tag Manager integration
-- ✅ EmailJS contact form integration
-- ✅ Booking snippet embed on /rent page
-- ✅ Lightweight CSS modules (no heavy UI frameworks)
-- ✅ SEO optimized with metadata per page
-- ✅ Accessible components
+Jed approved pointing this domain. Nameservers are already Bluehost (`ns1.bluehost.com` / `ns2.bluehost.com`). Going live still requires uploading `out/` in cPanel (this agent has no FTP/cPanel password).
 
-## Pages
+## What it is
 
-- `/` - Home page
-- `/unit-sizes/` - Unit sizing guide with "what fits" cards
-- `/faq/` - Frequently asked questions
-- `/about/` - About us page
-- `/rent/` - Reservation page with booking embed
-- `/contact/` - Contact form and information
+- One page at `/` (Elm Mott section order: hero, What fits, What you get, Where it is, How to rent, Who it’s for, visible FAQ, Ready, footer NAP)
+- Colors and buttons from live Storeganise: green `#75C157`, dark forest footer, pale green hero wash, Inter
+- Book → `https://www.brazosoaksstorage.com/sites/brazos-oaks-storage`
+- Phone → `(254) 744-5127` / `tel:+12547445127`
+- 10×10 climate is waitlist (“Notify me”), not a Book button
+- Canonical: `https://wacoclimatestorage.com`
 
-## Getting Started
+## Local preview
 
-### Prerequisites
-
-- Node.js 18+ and npm
-
-### Installation
-
-1. Install dependencies:
 ```bash
 npm install
-```
-
-2. Set up environment variables:
-```bash
-cp .env.example .env.local
-```
-
-Edit `.env.local` and add your configuration:
-```
-# Google Tag Manager (optional)
-NEXT_PUBLIC_GTM_ID=GTM-XXXXXXX
-
-# EmailJS Configuration (required for contact form)
-NEXT_PUBLIC_EMAILJS_PUBLIC_KEY=your_public_key
-NEXT_PUBLIC_EMAILJS_SERVICE_ID=your_service_id
-NEXT_PUBLIC_EMAILJS_TEMPLATE_ID=your_template_id
-```
-
-See `EMAILJS_SETUP.md` for detailed EmailJS setup instructions.
-
-3. Run the development server:
-```bash
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+Open [http://localhost:3000](http://localhost:3000).
 
-### Building for Production
-
-Build the static site:
-```bash
-npm run build
-```
-
-This creates an `out/` directory with all static files ready for deployment.
-
-## Deployment to Bluehost
-
-### Step 1: Build the Site
+## Build for Bluehost
 
 ```bash
 npm run build
 ```
 
-This generates the static files in the `out/` directory.
+Upload **the contents of `out/`** (not the folder itself) to the domain’s `public_html`.
 
-### Step 2: Upload to Bluehost
-
-1. Log into your Bluehost cPanel
-2. Navigate to **File Manager**
-3. Go to `public_html` (or your domain's root directory)
-4. **Delete or backup** any existing files in `public_html`
-5. Upload **all contents** from the `out/` directory to `public_html`
-
-**Important:** Upload the contents of `out/`, not the `out` folder itself.
-
-The structure should be:
 ```
 public_html/
   ├── _next/
-  ├── unit-sizes/
-  ├── faq/
-  ├── about/
-  ├── rent/
-  ├── contact/
+  ├── images/
+  ├── .htaccess
   ├── index.html
-  └── ... (other files)
+  └── …
 ```
 
-### Step 3: Verify Deployment
+Keep or merge `.htaccess` from `out/` so `/climate/` and old stub paths 301 to `/`.
 
-1. Visit your domain in a browser
-2. Test all pages:
-   - Home page loads
-   - Navigation works
-   - All routes are accessible
-   - Mobile menu works
+### After upload
 
-## Post-Deployment Checklist
+- [ ] `https://wacoclimatestorage.com/` (or the Bluehost temp URL) shows this one-pager
+- [ ] Book opens Brazos Oaks Storeganise, not Oak
+- [ ] Phone is (254) 744-5127
+- [ ] 10×10 shows Waitlist / Notify me
+- [ ] Hero and “Where it is” use the real facility photos
 
-### ✅ Page Routing
-- [ ] Home page (`/`) loads correctly
-- [ ] `/unit-sizes/` page loads
-- [ ] `/faq/` page loads
-- [ ] `/about/` page loads
-- [ ] `/rent/` page loads
-- [ ] `/contact/` page loads
-- [ ] Navigation links work on all pages
-- [ ] Mobile menu works correctly
+## DNS (already on Bluehost)
 
-### ✅ Google Tag Manager
-- [ ] GTM script loads (check browser console)
-- [ ] `dataLayer` is available (check browser console: `window.dataLayer`)
-- [ ] Test CTA clicks fire `cta_click` events
-- [ ] Test booking embed loads and fires `rent_embed_loaded` event
-- [ ] Test contact form submission fires `contact_submit` event
+As of 2026-08-30:
 
-### ✅ Booking Embed
-- [ ] `/rent/` page shows "Load Reservation Tool" button
-- [ ] Clicking button loads the booking snippet
-- [ ] Booking snippet displays correctly
-- [ ] External link button works (if configured)
-- [ ] `rent_embed_loaded` event fires when embed loads
+- Nameservers: `ns1.bluehost.com`, `ns2.bluehost.com`
+- A record: `66.81.203.198` (`wacoclimatestorage.com` and `www`)
+- Live fetch: **502** until files are in that account’s document root
 
-### ✅ Contact Form
-- [ ] Form fields are accessible
-- [ ] Form validation works
-- [ ] Success message appears on submit
-- [ ] `contact_submit` event fires on submit
+That is the same registrar/host pattern as `elmmottstorage.com` (also Bluehost NS; different server IP `162.241.224.104`).
 
-### ✅ Mobile Responsiveness
-- [ ] Site looks good on mobile devices
-- [ ] Mobile menu opens and closes correctly
-- [ ] All buttons and links are tappable
-- [ ] Text is readable on small screens
+**Remaining (cPanel, not DNS):** add/assign `wacoclimatestorage.com` as an addon domain, then upload the contents of `out/` into its `public_html`. Enable SSL (Let’s Encrypt) after the files are there.
 
-## Configuration
+## Booking URLs
 
-### Google Tag Manager
+| Action | URL |
+| --- | --- |
+| Book / most sizes | https://www.brazosoaksstorage.com/sites/brazos-oaks-storage |
+| 10×20 climate | https://www.brazosoaksstorage.com/sites/brazos-oaks-storage/10x20ac |
+| 10×10 waitlist | mailto:info@brazosoaksstorage.com |
 
-Set the `NEXT_PUBLIC_GTM_ID` environment variable in `.env.local` (for development) or configure it in your Bluehost hosting environment if they support environment variables.
-
-If GTM ID is not set, the site will still work but analytics tracking will be disabled (events will only log to console).
-
-### Booking Snippet
-
-Edit `src/lib/bookingSnippet.js` to replace the placeholder HTML with your actual booking provider's embed code.
-
-## Project Structure
-
-```
-src/
-  ├── app/
-  │   ├── layout.js          # Root layout with Nav/Footer
-  │   ├── globals.css         # Global styles
-  │   ├── page.js             # Home page
-  │   ├── unit-sizes/
-  │   │   └── page.js
-  │   ├── faq/
-  │   │   └── page.js
-  │   ├── about/
-  │   │   └── page.js
-  │   ├── rent/
-  │   │   └── page.js
-  │   └── contact/
-  │       └── page.js
-  ├── components/
-  │   ├── Nav.js
-  │   ├── Footer.js
-  │   ├── CTAButton.js
-  │   ├── FeatureCard.js
-  │   ├── UnitSizeCard.js
-  │   ├── FAQAccordion.js
-  │   └── BookingEmbed.js
-  └── lib/
-      ├── analytics.js        # GTM tracking helpers
-      ├── bookingSnippet.js   # Booking embed HTML
-      └── data.js             # Unit sizes, FAQ, features
-```
-
-## Analytics Events
-
-The site tracks the following events via Google Tag Manager:
-
-- `cta_click` - When "Reserve a Unit" or other CTA buttons are clicked
-  - Parameters: `cta_name`, `page`
-- `rent_embed_loaded` - When booking snippet is loaded on /rent page
-  - Parameters: `page`
-- `contact_submit` - When contact form is submitted
-  - Parameters: `page`
-
-## Development
-
-- `npm run dev` - Start development server
-- `npm run build` - Build for production (creates `out/` directory)
-- `npm run start` - Start production server (not needed for static export)
-- `npm run lint` - Run ESLint
-
-## Support
-
-For issues or questions, contact the development team.
-
+Prices on the page are from live Storeganise (2026-08-30). Do not invent sizes or rates.

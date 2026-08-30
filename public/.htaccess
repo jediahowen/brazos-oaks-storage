@@ -1,0 +1,17 @@
+# Compact climate landing for wacoclimatestorage.com (Bluehost)
+#
+# This repo is a one-page static site. Upload the contents of out/ to the
+# domain's public_html. Jed must approve before pointing DNS.
+#
+# Do not change DNS, Bluehost account settings, or the registrar from this file.
+
+RewriteEngine On
+RewriteBase /
+
+# www → apex (optional; harmless if the cert already covers both)
+RewriteCond %{HTTP_HOST} ^www\.wacoclimatestorage\.com$ [NC]
+RewriteRule ^ https://wacoclimatestorage.com%{REQUEST_URI} [R=301,L]
+
+# Old preview path and stub marketing routes → the one homepage
+RewriteRule ^climate/?$ / [R=301,L]
+RewriteRule ^(unit-sizes|faq|about|rent|contact)/?$ / [R=301,L]

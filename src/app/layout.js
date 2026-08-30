@@ -1,14 +1,15 @@
 import { Inter } from 'next/font/google';
 import Script from 'next/script';
-import Nav from '@/components/Nav';
-import Footer from '@/components/Footer';
+import { CLIMATE_CANONICAL, CLIMATE_META } from '@/lib/climate';
 import './globals.css';
 
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata = {
-  title: '[Site Name] - [Tagline]',
-  description: '[Site description for search results.]',
+  metadataBase: new URL(CLIMATE_CANONICAL),
+  title: CLIMATE_META.title,
+  description: CLIMATE_META.description,
+  icons: { icon: '/images/logo.png' },
 };
 
 export default function RootLayout({ children }) {
@@ -42,11 +43,8 @@ export default function RootLayout({ children }) {
             </noscript>
           </>
         )}
-        <Nav />
-        <main>{children}</main>
-        <Footer />
+        {children}
       </body>
     </html>
   );
 }
-

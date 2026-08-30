@@ -4,61 +4,30 @@
   margin: 0;
 }
 
-:root {  /* Brand Colors */
-  --color-primary: 12 25% 45%; /* #835852 - Primary Brand Color */
-  --color-primary-hover: 12 25% 38%; /* Darker for hover */
-  --color-cta: 18 63% 66%; /* #DA8B64 - Primary CTA Color */
-  --color-cta-hover: 18 63% 58%; /* Darker for hover */
-  --color-cta-secondary: 207 87% 61%; /* #41A2F4 - Secondary CTA Color */
-  --color-cta-secondary-hover: 207 87% 53%; /* Darker for hover */
-  --color-accent: 38 90% 67%; /* #F7B55B - Accent/Highlight Color */
-  --color-accent-hover: 38 90% 60%; /* Darker for hover */
-  --color-background: 0 0% 100%; /* #FFFFFF - Primary Background */
-  
-  /* Semantic Colors */
-  --background: var(--color-background);
-  --foreground: 0 15% 8%; /* Very dark red, almost black */
-  --card: var(--color-background);
-  --card-foreground: 0 15% 8%; /* Very dark red, almost black */
-  --primary: var(--color-primary);
-  --primary-foreground: 0 0% 100%; /* White text on primary */
-  --secondary: var(--color-cta-secondary);
-  --secondary-foreground: 0 0% 100%; /* White text on secondary */
-  --accent: var(--color-accent);
-  --accent-foreground: 0 15% 8%; /* Very dark red text on accent */
-  --muted: 0 0% 96%;
-  --muted-foreground: 0 10% 35%; /* Dark red-gray for muted text */
-  --border: 0 0% 90%;
+/* Live Brazos Oaks / Storeganise tokens from brazosoaksstorage.com */
+:root {
+  --brand: #75c157;
+  --brand-dark: rgb(38, 63, 28);
+  --brand-dark-rgb: 38, 63, 28;
+  --brand-light: rgb(238, 247, 234);
+  --brand-text: #fff;
+  --brand-hover: rgb(145, 206, 122);
+  --brand-dark-hover: rgb(83, 103, 75);
+  --ink: #1a1a1a;
+  --muted: #4a5158;
+  --line: rgb(38 63 28 / 0.14);
+  --background: #fff;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    /* Keep brand colors but adjust for dark mode */
-    --color-background: 0 10% 8%; /* Very dark background */
-    
-    /* Semantic Colors for Dark Mode */
-    --background: var(--color-background);
-    --foreground: 0 0% 95%; /* Light text for dark background */
-    --card: 0 10% 12%; /* Slightly lighter than background */
-    --card-foreground: 0 0% 95%; /* Light text on cards */
-    --primary: var(--color-primary); /* Keep brand color */
-    --primary-foreground: 0 0% 100%; /* White text on primary */
-    --secondary: var(--color-cta-secondary); /* Keep secondary CTA */
-    --secondary-foreground: 0 0% 100%; /* White text on secondary */
-    --accent: var(--color-accent); /* Keep accent color */
-    --accent-foreground: 0 15% 8%; /* Dark text on accent */
-    --muted: 0 10% 15%;
-    --muted-foreground: 0 0% 70%; /* Lighter muted text for dark mode */
-    --border: 0 10% 20%; /* Darker borders for dark mode */
-  }
+html,
+body {
+  min-height: 100%;
 }
 
 body {
-  color: hsl(var(--foreground));
-  background: hsl(var(--background));
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
+  color: var(--ink);
+  background: var(--background);
+  font-family: inherit;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -67,4 +36,3 @@ a {
   color: inherit;
   text-decoration: none;
 }
-
