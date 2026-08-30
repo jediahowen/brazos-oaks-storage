@@ -52,12 +52,14 @@ This command:
 ### Step 2: Verify Build Output
 
 After building, check that the `out/` directory contains:
-- `index.html` (home page)
+- `index.html` (marketing home page)
+- `climate/` folder with `index.html` (compact wacoclimatestorage.com landing)
 - `unit-sizes/` folder with `index.html`
 - `faq/` folder with `index.html`
 - `about/` folder with `index.html`
 - `rent/` folder with `index.html`
 - `contact/` folder with `index.html`
+- `.htaccess` (host-aware rewrite for wacoclimatestorage.com — merge if you already have rules)
 - `_next/` folder with JavaScript and CSS assets
 
 ## Uploading to Bluehost
@@ -102,6 +104,9 @@ After building, check that the `out/` directory contains:
      │   └── index.html
      ├── contact/
      │   └── index.html
+     ├── climate/
+     │   └── index.html
+     ├── .htaccess
      └── index.html
    ```
 
@@ -122,6 +127,7 @@ After building, check that the `out/` directory contains:
 ### ✅ Basic Functionality
 
 - [ ] **Home Page** (`/`) loads correctly
+- [ ] **Climate landing** (`/climate/`) loads (compact BOFU page)
 - [ ] **Navigation** works on all pages
 - [ ] **Mobile Menu** opens and closes properly
 - [ ] **All Links** work correctly

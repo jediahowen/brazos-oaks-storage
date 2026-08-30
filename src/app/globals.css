@@ -68,3 +68,13 @@ a {
   text-decoration: none;
 }
 
+/* Compact climate landing on wacoclimatestorage.com: hide marketing chrome
+   before React hydrates (see public/.htaccess for the Apache Host rewrite). */
+html[data-climate-host] .site-chrome {
+  display: none !important;
+}
+
+html[data-climate-host] .marketing-home {
+  display: none !important;
+}
+

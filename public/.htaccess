@@ -1,0 +1,23 @@
+# Compact climate landing for wacoclimatestorage.com
+#
+# Static export cannot read Host at build time. On Bluehost/Apache this
+# internally serves /climate/index.html when the request Host is
+# wacoclimatestorage.com (or www), so the vanity domain keeps URL "/".
+#
+# If this host is anything else, the existing marketing homepage stays at /.
+#
+# Fallback if .htaccess is not applied: client JS on / swaps in the compact
+# page when Host matches. Preview anytime at /climate/.
+#
+# Jed must approve before pointing wacoclimatestorage.com DNS. Do not change
+# DNS, Bluehost, or the registrar from this file.
+
+RewriteEngine On
+RewriteBase /
+
+# Host-aware compact landing at /
+RewriteCond %{HTTP_HOST} ^(www\.)?wacoclimatestorage\.com$ [NC]
+RewriteRule ^$ climate/index.html [L]
+
+RewriteCond %{HTTP_HOST} ^(www\.)?wacoclimatestorage\.com$ [NC]
+RewriteRule ^index\.html$ climate/index.html [L]

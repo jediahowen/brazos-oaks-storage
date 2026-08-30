@@ -16,12 +16,57 @@ A fast, lightweight marketing website for Brazos Oaks Storage built with Next.js
 
 ## Pages
 
-- `/` - Home page
+- `/` - Home page (existing marketing site)
 - `/unit-sizes/` - Unit sizing guide with "what fits" cards
 - `/faq/` - Frequently asked questions
 - `/about/` - About us page
 - `/rent/` - Reservation page with booking embed
 - `/contact/` - Contact form and information
+- `/climate/` - Compact BOFU landing for **wacoclimatestorage.com** (preview on any host)
+
+## Compact landing (wacoclimatestorage.com)
+
+A short climate-controlled landing modeled on [elmmottstorage.com](https://elmmottstorage.com), pointed at **Brazos Oaks Storage** only.
+
+**Do not point DNS until Jed approves.** This repo does not change DNS, Bluehost, or the registrar.
+
+### Preview
+
+```bash
+npm run dev
+```
+
+Open [http://localhost:3000/climate/](http://localhost:3000/climate/). The existing marketing homepage at `/` is unchanged.
+
+### Host behavior (static export)
+
+Next.js `output: "export"` cannot read `Host` at request time. Host-aware `/` works like this:
+
+1. **Apache / Bluehost (preferred):** `public/.htaccess` internally serves `climate/index.html` when `Host` is `wacoclimatestorage.com` or `www.wacoclimatestorage.com`. The URL stays `/`. Any other host (including `brazosoaksstorage.com` and localhost) keeps the marketing homepage at `/`.
+2. **JS fallback:** If `.htaccess` is not applied, a small client check on `/` swaps in the compact page when the hostname is `wacoclimatestorage.com`.
+3. **Until rewrite is easy:** 301 or reverse-proxy `wacoclimatestorage.com/` → `/climate/` on the marketing site. Canonical on the compact page is already `https://wacoclimatestorage.com`.
+
+Upload the generated `out/.htaccess` with the rest of the static files. If Bluehost already has custom rewrite rules, merge them; do not blindly overwrite a production `.htaccess` you still need.
+
+### Booking and NAP (Brazos Oaks only)
+
+| Item | Value |
+| --- | --- |
+| Brand | Brazos Oaks Storage |
+| Canonical | https://wacoclimatestorage.com |
+| Address | 2932 W Elm Mott Dr, Waco, TX 76705 |
+| Phone | (254) 744-5127 · `tel:+12547445127` |
+| Email | info@brazosoaksstorage.com |
+| Booking | https://www.brazosoaksstorage.com/sites/brazos-oaks-storage |
+| 10×20 climate | https://www.brazosoaksstorage.com/sites/brazos-oaks-storage/10x20ac |
+
+Compact CTAs go to Brazos Oaks Storeganise or the Brazos Oaks phone. Never Oak Storage (`254-300-1778` or `booking.oakstorage.com`).
+
+Climate prices on the page are from live Storeganise (2026-08-30). The 10×10 climate unit is waitlist (“Notify me”), not a Book button.
+
+### Photos
+
+Real Brazos Oaks photos live in `public/images/`: `logo.png` (header), `main-facility.png` (hero), `drone.png` (Where it is).
 
 ## Getting Started
 
@@ -116,6 +161,7 @@ public_html/
 
 ### ✅ Page Routing
 - [ ] Home page (`/`) loads correctly
+- [ ] `/climate/` compact landing loads (preview for wacoclimatestorage.com)
 - [ ] `/unit-sizes/` page loads
 - [ ] `/faq/` page loads
 - [ ] `/about/` page loads
@@ -178,8 +224,10 @@ src/
   │   │   └── page.js
   │   ├── rent/
   │   │   └── page.js
-  │   └── contact/
-  │       └── page.js
+  │   ├── contact/
+  │   │   └── page.js
+  │   └── climate/
+  │       └── page.js          # Compact wacoclimatestorage.com landing
   ├── components/
   │   ├── Nav.js
   │   ├── Footer.js

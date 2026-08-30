@@ -1,5 +1,6 @@
 import CTAButton from '@/components/CTAButton';
 import FeatureCard from '@/components/FeatureCard';
+import HostAwareHome from '@/components/HostAwareHome';
 import { features } from '@/lib/data';
 import styles from './page.module.css';
 
@@ -10,7 +11,8 @@ export const metadata = {
 
 export default function Home() {
   return (
-    <>
+    <HostAwareHome>
+      <>
       <section className={styles.hero}>
         <div className={styles.heroBackground} />
         <div className={styles.heroContent}>
@@ -136,7 +138,8 @@ export default function Home() {
           </div>
         </div>
       </section>
-    </>
+      </>
+    </HostAwareHome>
   );
 }
 

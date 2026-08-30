@@ -1,7 +1,7 @@
 import { Inter } from 'next/font/google';
 import Script from 'next/script';
-import Nav from '@/components/Nav';
-import Footer from '@/components/Footer';
+import SiteChrome from '@/components/SiteChrome';
+import { CLIMATE_HOST_SCRIPT } from '@/lib/climate';
 import './globals.css';
 
 const inter = Inter({ subsets: ['latin'] });
@@ -17,6 +17,9 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body className={inter.className}>
+        <script
+          dangerouslySetInnerHTML={{ __html: CLIMATE_HOST_SCRIPT }}
+        />
         {gtmId && (
           <>
             <Script
@@ -42,9 +45,7 @@ export default function RootLayout({ children }) {
             </noscript>
           </>
         )}
-        <Nav />
-        <main>{children}</main>
-        <Footer />
+        <SiteChrome>{children}</SiteChrome>
       </body>
     </html>
   );
