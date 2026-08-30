@@ -1,14 +1,15 @@
 import { Inter } from 'next/font/google';
 import Script from 'next/script';
-import SiteChrome from '@/components/SiteChrome';
-import { CLIMATE_HOST_SCRIPT } from '@/lib/climate';
+import { CLIMATE_CANONICAL, CLIMATE_META } from '@/lib/climate';
 import './globals.css';
 
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata = {
-  title: '[Site Name] - [Tagline]',
-  description: '[Site description for search results.]',
+  metadataBase: new URL(CLIMATE_CANONICAL),
+  title: CLIMATE_META.title,
+  description: CLIMATE_META.description,
+  icons: { icon: '/images/logo.png' },
 };
 
 export default function RootLayout({ children }) {
@@ -17,9 +18,6 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body className={inter.className}>
-        <script
-          dangerouslySetInnerHTML={{ __html: CLIMATE_HOST_SCRIPT }}
-        />
         {gtmId && (
           <>
             <Script
@@ -45,9 +43,8 @@ export default function RootLayout({ children }) {
             </noscript>
           </>
         )}
-        <SiteChrome>{children}</SiteChrome>
+        {children}
       </body>
     </html>
   );
 }
-

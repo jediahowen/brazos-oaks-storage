@@ -3,12 +3,12 @@
   display: flex;
   flex-direction: column;
   background: #fff;
-  color: hsl(12 20% 12%);
+  color: var(--ink);
 }
 
 .header {
   background: #fff;
-  border-bottom: 1px solid hsl(18 30% 88%);
+  border-bottom: 1px solid var(--line);
 }
 
 .headerInner {
@@ -63,14 +63,14 @@
 }
 
 .headerPhone {
-  color: hsl(var(--color-primary));
+  color: var(--brand-dark);
   font-weight: 500;
   white-space: nowrap;
   font-size: 0.75rem;
-  text-decoration: none;
 }
 
 .headerPhone:hover {
+  color: var(--brand);
   text-decoration: underline;
 }
 
@@ -84,16 +84,15 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border-radius: 6px;
-  background: hsl(var(--color-cta));
-  color: #fff;
+  border-radius: 4px;
+  background: var(--brand);
+  color: var(--brand-text);
   font-weight: 600;
   padding: 0.5rem 0.75rem;
-  text-decoration: none;
 }
 
 .bookHeader:hover {
-  background: hsl(var(--color-cta-hover));
+  background: var(--brand-hover);
 }
 
 @media (min-width: 640px) {
@@ -103,7 +102,7 @@
 }
 
 .hero {
-  background: hsl(18 45% 96%);
+  background: var(--brand-light);
 }
 
 .heroInner {
@@ -132,7 +131,7 @@
   font-size: 1.875rem;
   line-height: 1.15;
   font-weight: 800;
-  color: hsl(12 22% 16%);
+  color: var(--brand-dark);
   text-wrap: balance;
 }
 
@@ -151,7 +150,7 @@
 .lede {
   margin-top: 1.25rem;
   font-size: 1.125rem;
-  color: hsl(12 22% 16%);
+  color: var(--brand-dark);
 }
 
 @media (min-width: 640px) {
@@ -163,7 +162,7 @@
 .heroLine {
   margin-top: 0.75rem;
   font-size: 1rem;
-  color: hsl(12 10% 28%);
+  color: var(--ink);
 }
 
 @media (min-width: 640px) {
@@ -184,12 +183,11 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border-radius: 6px;
+  border-radius: 4px;
   font-weight: 600;
   padding: 0.75rem 1.5rem;
   font-size: 1rem;
-  text-decoration: none;
-  transition: background-color 0.15s, color 0.15s;
+  transition: background-color 0.15s, color 0.15s, border-color 0.15s;
 }
 
 @media (min-width: 640px) {
@@ -200,36 +198,37 @@
 }
 
 .btnPrimary {
-  background: hsl(var(--color-cta));
-  color: #fff;
+  background: var(--brand);
+  color: var(--brand-text);
 }
 
 .btnPrimary:hover {
-  background: hsl(var(--color-cta-hover));
+  background: var(--brand-hover);
 }
 
 .btnSecondary {
-  border: 2px solid hsl(var(--color-primary));
-  color: hsl(var(--color-primary));
+  border: 2px solid var(--brand);
+  color: var(--brand-dark);
   background: transparent;
 }
 
 .btnSecondary:hover {
-  background: hsl(18 45% 96%);
+  background: var(--brand);
+  color: var(--brand-text);
 }
 
 .napLine {
   margin-top: 1rem;
   font-size: 0.875rem;
-  color: hsl(12 8% 40%);
+  color: var(--muted);
 }
 
 .heroPhoto {
   position: relative;
   aspect-ratio: 16 / 10;
-  border-radius: 8px;
+  border-radius: 4px;
   overflow: hidden;
-  background: hsl(12 10% 90%);
+  background: var(--brand-light);
   box-shadow: 0 1px 2px rgb(0 0 0 / 0.06);
 }
 
@@ -247,7 +246,7 @@
   gap: 3.5rem;
   font-size: 17px;
   line-height: 1.65;
-  color: hsl(12 10% 28%);
+  color: var(--ink);
 }
 
 @media (min-width: 640px) {
@@ -259,7 +258,7 @@
 .sectionTitle {
   font-size: 1.5rem;
   font-weight: 700;
-  color: hsl(12 22% 16%);
+  color: var(--brand-dark);
   margin-bottom: 1rem;
 }
 
@@ -277,22 +276,22 @@
   position: relative;
   margin-top: 1.5rem;
   aspect-ratio: 16 / 9;
-  border-radius: 8px;
+  border-radius: 4px;
   overflow: hidden;
-  background: hsl(12 10% 90%);
+  background: var(--brand-light);
 }
 
 .sizeList {
   list-style: none;
   margin-top: 1.5rem;
-  border: 1px solid hsl(18 30% 88%);
-  border-radius: 8px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
   overflow: hidden;
   background: #fff;
 }
 
 .sizeList li + li {
-  border-top: 1px solid hsl(18 30% 88%);
+  border-top: 1px solid var(--line);
 }
 
 .sizeLink,
@@ -301,7 +300,6 @@
   flex-direction: column;
   gap: 0.25rem;
   padding: 1rem;
-  text-decoration: none;
   color: inherit;
 }
 
@@ -315,21 +313,21 @@
 }
 
 .sizeLink:hover {
-  background: hsl(18 45% 96%);
+  background: var(--brand-light);
 }
 
 .sizeLabel {
   font-weight: 600;
-  color: hsl(12 22% 16%);
+  color: var(--brand-dark);
 }
 
 .sizeMeta {
-  color: hsl(12 8% 40%);
+  color: var(--muted);
 }
 
 .sizePrice {
   font-weight: 700;
-  color: hsl(var(--color-cta));
+  color: var(--brand);
   white-space: nowrap;
 }
 
@@ -346,17 +344,17 @@
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  color: hsl(12 15% 38%);
+  color: var(--brand-dark);
 }
 
 .notifyLink {
   font-weight: 600;
-  color: hsl(var(--color-primary));
+  color: var(--brand-dark);
   text-decoration: underline;
 }
 
 .notifyLink:hover {
-  color: hsl(var(--color-primary-hover));
+  color: var(--brand);
 }
 
 .note {
@@ -364,9 +362,13 @@
 }
 
 .note a {
-  color: hsl(var(--color-primary));
+  color: var(--brand-dark);
   font-weight: 600;
   text-decoration: underline;
+}
+
+.note a:hover {
+  color: var(--brand);
 }
 
 .getList {
@@ -384,13 +386,17 @@
 }
 
 .mapsLink:hover {
-  color: hsl(var(--color-primary));
+  color: var(--brand);
 }
 
 .inlineLink {
-  color: hsl(var(--color-primary));
+  color: var(--brand-dark);
   font-weight: 600;
   text-decoration: underline;
+}
+
+.inlineLink:hover {
+  color: var(--brand);
 }
 
 .faqList {
@@ -401,7 +407,7 @@
 
 .faqItem dt {
   font-weight: 600;
-  color: hsl(12 22% 16%);
+  color: var(--brand-dark);
 }
 
 .faqItem dd {
@@ -409,8 +415,8 @@
 }
 
 .ready {
-  border-radius: 8px;
-  background: hsl(18 45% 96%);
+  border-radius: 4px;
+  background: var(--brand-light);
   padding: 2rem 1.25rem;
 }
 
@@ -422,9 +428,9 @@
 
 .footer {
   margin-top: auto;
-  border-top: 1px solid hsl(12 20% 28%);
-  background: hsl(12 22% 16%);
-  color: hsl(18 40% 88%);
+  border-top: 1px solid var(--brand-dark-hover);
+  background: var(--brand-dark);
+  color: var(--brand-light);
 }
 
 .footerInner {
@@ -451,7 +457,6 @@
 
 .footerInner a {
   color: inherit;
-  text-decoration: none;
 }
 
 .footerInner a:hover {
@@ -475,5 +480,5 @@
   padding-top: 1rem;
   border-top: 1px solid rgb(255 255 255 / 0.15);
   font-size: 0.75rem;
-  color: hsl(18 20% 70%);
+  color: rgb(238 247 234 / 0.7);
 }

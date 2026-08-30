@@ -4,8 +4,6 @@
  * Never use Oak Storage phone (254) 300-1778 or booking.oakstorage.com.
  */
 
-export const CLIMATE_HOSTS = ['wacoclimatestorage.com'];
-
 export const CLIMATE_CANONICAL = 'https://wacoclimatestorage.com';
 
 export const BRAND = 'Brazos Oaks Storage';
@@ -126,25 +124,6 @@ export const WHAT_YOU_GET = [
   'A person who knows the units when you call. Not a call center.',
 ];
 
-export function isClimateHost(hostname) {
-  const host = String(hostname || '')
-    .replace(/:\d+$/, '')
-    .replace(/^www\./i, '')
-    .toLowerCase();
-  return CLIMATE_HOSTS.includes(host);
-}
-
-export function isClimatePath(pathname) {
-  const path = String(pathname || '').replace(/\/+$/, '') || '/';
-  return path === '/climate';
-}
-
-export function shouldHideMarketingChrome(hostname, pathname) {
-  if (isClimatePath(pathname)) return true;
-  const path = String(pathname || '').replace(/\/+$/, '') || '/';
-  return isClimateHost(hostname) && path === '/';
-}
-
 export function getClimateJsonLd() {
   const heroImage = `${CLIMATE_CANONICAL}/images/main-facility.png`;
   const droneImage = `${CLIMATE_CANONICAL}/images/drone.png`;
@@ -204,5 +183,3 @@ export function getClimateJsonLd() {
     },
   ];
 }
-
-export const CLIMATE_HOST_SCRIPT = `(function(){try{var h=(location.hostname||'').replace(/:\\d+$/,'').replace(/^www\\./i,'').toLowerCase();if(h==='wacoclimatestorage.com'){document.documentElement.setAttribute('data-climate-host','1');}}catch(e){}})();`;

@@ -7,6 +7,7 @@ import {
   CLIMATE_SIZES,
   EMAIL,
   MAPS_URL,
+  MARKETING_SITE_URL,
   PHONE_DISPLAY,
   PHONE_TEL,
   WHAT_YOU_GET,
@@ -14,7 +15,7 @@ import {
 } from '@/lib/climate';
 import styles from './ClimateLanding.module.css';
 
-export default function ClimateLanding({ homeHref = '/climate/' }) {
+export default function ClimateLanding({ homeHref = '/' }) {
   const year = new Date().getFullYear();
   const jsonLd = getClimateJsonLd();
 
@@ -261,6 +262,7 @@ export default function ClimateLanding({ homeHref = '/climate/' }) {
           <p className={styles.footerBook}>
             <a href={BOOKING_URL}>Book</a>
             <a href={PHONE_TEL}>Call {PHONE_DISPLAY}</a>
+            <a href={MARKETING_SITE_URL}>brazosoaksstorage.com</a>
           </p>
           <p className={styles.copyright}>
             © {year} {BRAND}. {ADDRESS_FULL}.

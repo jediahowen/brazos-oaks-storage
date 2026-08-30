@@ -1,23 +1,17 @@
-# Compact climate landing for wacoclimatestorage.com
+# Compact climate landing for wacoclimatestorage.com (Bluehost)
 #
-# Static export cannot read Host at build time. On Bluehost/Apache this
-# internally serves /climate/index.html when the request Host is
-# wacoclimatestorage.com (or www), so the vanity domain keeps URL "/".
+# This repo is a one-page static site. Upload the contents of out/ to the
+# domain's public_html. Jed must approve before pointing DNS.
 #
-# If this host is anything else, the existing marketing homepage stays at /.
-#
-# Fallback if .htaccess is not applied: client JS on / swaps in the compact
-# page when Host matches. Preview anytime at /climate/.
-#
-# Jed must approve before pointing wacoclimatestorage.com DNS. Do not change
-# DNS, Bluehost, or the registrar from this file.
+# Do not change DNS, Bluehost account settings, or the registrar from this file.
 
 RewriteEngine On
 RewriteBase /
 
-# Host-aware compact landing at /
-RewriteCond %{HTTP_HOST} ^(www\.)?wacoclimatestorage\.com$ [NC]
-RewriteRule ^$ climate/index.html [L]
+# www → apex (optional; harmless if the cert already covers both)
+RewriteCond %{HTTP_HOST} ^www\.wacoclimatestorage\.com$ [NC]
+RewriteRule ^ https://wacoclimatestorage.com%{REQUEST_URI} [R=301,L]
 
-RewriteCond %{HTTP_HOST} ^(www\.)?wacoclimatestorage\.com$ [NC]
-RewriteRule ^index\.html$ climate/index.html [L]
+# Old preview path and stub marketing routes → the one homepage
+RewriteRule ^climate/?$ / [R=301,L]
+RewriteRule ^(unit-sizes|faq|about|rent|contact)/?$ / [R=301,L]
