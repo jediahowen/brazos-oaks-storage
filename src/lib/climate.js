@@ -119,7 +119,7 @@ export const WHAT_YOU_GET = [
   'Cameras, a fence, and lights. Jed lives next door.',
   'Month-to-month. Leave when you’re done.',
   'Reserve free. You pay at move-in.',
-  '$1 lock at signup, or bring a discus padlock.',
+  '$5 lock at signup, or bring a discus padlock.',
   'Email or text a lower Waco-area price. They beat it 10%.',
   'A person who knows the units when you call. Not a call center.',
 ];

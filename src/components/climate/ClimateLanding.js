@@ -173,8 +173,18 @@ export default function ClimateLanding({ homeHref = '/' }) {
               North Waco / Elm Mott, north of Waco on I-35, off FM 308 / 933.
             </p>
             <p>
-              This is not downtown Extra Space. Same family as Oak Storage. This
-              page is Brazos Oaks.
+              This isn&apos;t a corporate facility. Family owned and managed from
+              right next door.
+            </p>
+            <p>
+              We also have a facility in Elm Mott called{' '}
+              <a
+                href="https://elmmottstorage.com"
+                className={styles.inlineLink}
+              >
+                Oak Storage
+              </a>
+              . It&apos;s right by the racetrack.
             </p>
             <div className={styles.placePhoto}>
               <Image
